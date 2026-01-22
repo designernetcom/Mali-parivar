@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "क्षत्रिय माळी परिवार",
+    "slug": "mali-parivar-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/adaptive-icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/banner.jpeg",
+      "resizeMode": "cover",
+      "backgroundColor": "#667eea"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.netcom2026.maliparivarapp"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "e3c222e5-894e-4b7c-874a-e3b37e5bc945"
+      }
+    }
+  }
+}
